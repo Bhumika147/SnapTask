@@ -1,0 +1,52 @@
+# ==============================
+# Java / Spring Boot
+# ==============================
+/target/
+/bin/
+/*.log
+*.class
+*.jar
+*.war
+*.ear
+*.iml
+/.idea/
+/.vscode/
+/out/
+/build/
+
+# ==============================
+# OS / IDE
+# ==============================
+.DS_Store
+Thumbs.db
+*.swp
+
+# ==============================
+# Environment / Secret Files
+# ==============================
+*.env
+firebase_private_keys.json
+application.properties
+
+# ==============================
+# React Native
+# ==============================
+/node_modules/
+/.expo/
+/dist/
+/android/
+/ios/
+/npm-debug.log
+yarn-error.log
+
+# ==============================
+# Others
+# ==============================
+*.tmp
+*.backup
+*.bak
+*.orig
+folder struture.txt
+idea.txtposter
+poster flow.txtseeker
+seeker flow.txt
